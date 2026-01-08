@@ -1,0 +1,27 @@
+# Web框架
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+
+# 数据验证
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# 股票数据获取
+yfinance>=0.2.40
+
+# HTTP请求
+requests>=2.32.0
+httpx>=0.28.0
+
+# 数据处理 (让yfinance自动安装兼容版本)
+# pandas和numpy会作为yfinance的依赖自动安装
+
+# 日志
+python-json-logger>=3.2.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 开发工具（可选）
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
