@@ -1,0 +1,24 @@
+Collecting pandas-market-calendars
+  Downloading pandas_market_calendars-5.2.4-py3-none-any.whl.metadata (9.3 kB)
+Collecting exchange-calendars>=3.3 (from pandas-market-calendars)
+  Downloading exchange_calendars-4.12-py3-none-any.whl.metadata (26 kB)
+Requirement already satisfied: pandas>=1.1 in d:\python314\lib\site-packages (from pandas-market-calendars) (2.3.3)
+Requirement already satisfied: numpy>=1.26.4 in d:\python314\lib\site-packages (from exchange-calendars>=3.3->pandas-market-calendars) (2.4.0)
+Collecting pyluach>=2.3.0 (from exchange-calendars>=3.3->pandas-market-calendars)
+  Downloading pyluach-2.3.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting toolz>=1.0.0 (from exchange-calendars>=3.3->pandas-market-calendars)
+  Downloading toolz-1.1.0-py3-none-any.whl.metadata (5.1 kB)
+Requirement already satisfied: tzdata>=2025.2 in d:\python314\lib\site-packages (from exchange-calendars>=3.3->pandas-market-calendars) (2025.3)
+Collecting korean_lunar_calendar>=0.3.1 (from exchange-calendars>=3.3->pandas-market-calendars)
+  Downloading korean_lunar_calendar-0.3.1-py3-none-any.whl.metadata (2.8 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in d:\python314\lib\site-packages (from pandas>=1.1->pandas-market-calendars) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in d:\python314\lib\site-packages (from pandas>=1.1->pandas-market-calendars) (2025.2)
+Requirement already satisfied: six>=1.5 in d:\python314\lib\site-packages (from python-dateutil>=2.8.2->pandas>=1.1->pandas-market-calendars) (1.17.0)
+Downloading pandas_market_calendars-5.2.4-py3-none-any.whl (127 kB)
+Downloading exchange_calendars-4.12-py3-none-any.whl (211 kB)
+Downloading korean_lunar_calendar-0.3.1-py3-none-any.whl (9.0 kB)
+Downloading pyluach-2.3.0-py3-none-any.whl (25 kB)
+Downloading toolz-1.1.0-py3-none-any.whl (58 kB)
+Installing collected packages: korean_lunar_calendar, toolz, pyluach, exchange-calendars, pandas-market-calendars
+
+Successfully installed exchange-calendars-4.12 korean_lunar_calendar-0.3.1 pandas-market-calendars-5.2.4 pyluach-2.3.0 toolz-1.1.0
